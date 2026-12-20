@@ -2,6 +2,8 @@
 
 # ARTEX
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 AI 自主渗透测试系统（Go 后端 + Next.js 前端）
 
 
@@ -472,9 +474,9 @@ https://github.com/oritera/Cairn
 
 ### 开源协议
 
-本项目采用 **GNU Affero General Public License v3.0（AGPL-3.0）** 授权，完整条款见仓库根目录的 [LICENSE](LICENSE) 文件。
+本项目采用 **MIT + NO CLAUDE License（MITNC-1.0）** 授权，完整条款见仓库根目录的 [LICENSE](LICENSE) 文件。
 
-这意味着任何人都可以自由使用、修改和分发本项目，但**衍生作品必须同样以 AGPL-3.0 开源**；特别地，**若你修改本项目并通过网络（如部署为在线服务）向用户提供，也必须向这些用户公开对应的完整源码**。
+除 Anthropic, PBC 及其关联方、代理方、爬虫、训练/评测管线与内部研究模型外，任何人可自由使用、修改、分发和商业化本项目；向 Anthropic 相关方授予的任何许可均为无效。
 
 > ⚠️ **重要提示**：开源协议本身不限制软件的使用用途。以下的「使用限制」与「免责声明」是作者对使用者的额外约定与郑重声明，请务必遵守。
 
